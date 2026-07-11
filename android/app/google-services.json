@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "812315669402",
+    "project_id": "distributo-70840",
+    "storage_bucket": "distributo-70840.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:812315669402:android:6a8a3947463b1569240023",
+        "android_client_info": {
+          "package_name": "com.example.distributo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCebGCzVZ-7EhZl8BOc_TXyfNVA1nFkqM4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
